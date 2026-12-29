@@ -3,6 +3,8 @@
 **A live visualizer for any M-VAVE FM-1.** Its sound, notes, clock and knobs, drawn as wide panels of diagonal lines that
 fall down the screen like water. For the studio, the stage and the stream.
 
+![Afterglow running its demo: six panels of diagonal lines, one per pattern, stacked like falling water](.github/images/screenshot.webp)
+
 **Open it:** <https://saulofilho.github.io/afterglow-fm1/> (Chrome or Edge) · **No FM-1?** <https://saulofilho.github.io/afterglow-fm1/?demo>
 
 Unofficial, not made or endorsed by M-VAVE.
